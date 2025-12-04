@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "ts-node-dev --esm --respawn --transpile-only src/app.ts",
-    "build":"rimraf dist && tsc",
+    "dev": "ts-node-dev --respawn --transpile-only src/app.ts",
+    "build": "rimraf dist && tsc",
     "start": "node dist/app.js"
   },
   "keywords": [],

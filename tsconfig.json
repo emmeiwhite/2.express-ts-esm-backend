@@ -15,10 +15,7 @@
 
     /* Strict Type-Checking */
     "strict": true /* Enables strict type checking options (noImplicitAny, etc.) */,
-    "skipLibCheck": true /* Skips type checking of declaration files to speed up compilation */,
-
-    /* Clean Build */
-    "clean": true /* Clean output directory before building */
+    "skipLibCheck": true /* Skips type checking of declaration files to speed up compilation */
   },
   "include": ["src/**/*"] /* Only compile files in src */,
   "exclude": ["node_modules"] /* Ignore node_modules */
